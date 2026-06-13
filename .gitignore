@@ -1,0 +1,26 @@
+# API 키 및 환경 파일
+.env
+*.env
+
+# 출력 파일 (생성된 음악)
+tests/output*.wav
+tests/output*.mp3
+tests/*.wav
+tests/*.mp3
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
